@@ -1,0 +1,12 @@
+.contador {
+  min-width: 300px; /* ancho minimo*/
+  height: 300px; /* altura */
+  font-size: 160px; /*tamaño de la letra */
+  padding: 25px; /* Crea un espacio interno entre el borde del contenedor y el contenido (el número)*/
+  color: white; /*color del texto*/
+  display: flex; /*sirve para alinear */
+  align-items: center; /* centra el contenedor verticamente*/
+  justify-content: center; /* centra el contenido horizontalmente */
+  border: 8px solid white; /* dibuja un borde grueso */
+  margin-bottom: 15px; /*Añade un margen inferior para separar este contador de cualquier elemento que esté debajo*/
+}

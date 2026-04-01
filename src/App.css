@@ -1,38 +1,41 @@
+* {
+  padding: 0; /*elimina los espacios internos*/
+  margin: 0;  /*elimina los espacios externos*/
+  box-sizing: border-box;  /*hace que el tamaño incluya padding y borde*/
+}
+
+html, 
+body {
+  background-color: #1b1b32;  /*color de fondo de la pagina*/
+}
+
 .App {
-  text-align: center;
+  display: flex;   /*activa Flexbox*/
+  flex-wrap: wrap;  /*permite que los elementos bajen de línea si no entran*/
+  align-items: center;  /*centra verticalmente*/
+  justify-content: center; /*centra horizontalmente*/
+  padding-top: 15px;  /*espacio arriba*/
+  font-family: Lato, sans-serif;  /*define la fuente*/
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.freecodecamp-logo-contenedor {
+  width: 100%; /*ocupa todo el ancho*/
+  display: flex; /*usa flexbox*/
+  align-items: center; /*centra verticalmente*/
+  justify-content: center; /*centra horizontalmente*/
+  margin: 20px; /*espacio alrededor*/
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.freecodecamp-logo {
+  height: 50px; /*altura fija*/
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.contenedor-principal {
+  height: 550px; /*altura fija*/
+  min-width: 600px; /*ancho mínimo*/
+  display: flex; /*usa flexbox*/
+  flex-wrap: wrap; /*permite que se acomoden los elementos*/
+  flex-direction: column; /*los elementos se ordenan en columna*/
+  align-items: center; /*centra horizontalmente*/
+  justify-content: center; /*centra verticalmente*/
 }

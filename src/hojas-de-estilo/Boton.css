@@ -1,0 +1,24 @@
+button {
+  width: 250px;  /*ancho de boton */
+  height: 80px;  /*altura del boton*/
+  font-size: 35px;  /*tamaño de la letra */
+  font-family: Roboto, sans-serif;  /*tipografia */
+  font-weight: bold; /*pone en negrita el texto */
+  color: white; /*color del texto */
+  border: 2px solid white; /* borde alrededor del boton */
+  border-radius: 15px;  /*redondea las esquinas del boton */
+  margin: 5px; /* crea un margen exterior */
+  cursor: pointer; /*Cambia el ícono del ratón por una manito cuando pasas por encima del boton*/
+}
+
+button:hover {
+  background-color: #00471b;  /* color de fondo de pagina*/
+}
+
+.boton-clic {
+  background-color: #002ead;  /* color de boton que hace click*/
+}
+
+.boton-reiniciar {
+  background-color: #5a01a7; /* color de boton que reinicia el conteo*/
+} 
